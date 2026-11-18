@@ -6,6 +6,8 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/liuqin
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/liuqin/proprietary/product/etc/displayconfig/display_id_4630947141052476290.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4630947141052476290.xml \
+    vendor/xiaomi/liuqin/proprietary/product/etc/displayconfig/display_id_4630947200012256898.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/displayconfig/display_id_4630947200012256898.xml \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/Keyboard_Upgrade_0x01.bin:$(TARGET_COPY_OUT_VENDOR)/etc/Keyboard_Upgrade_0x01.bin \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/Keyboard_Upgrade_0x02.bin:$(TARGET_COPY_OUT_VENDOR)/etc/Keyboard_Upgrade_0x02.bin \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/Keyboard_Upgrade_0x20.bin:$(TARGET_COPY_OUT_VENDOR)/etc/Keyboard_Upgrade_0x20.bin \
@@ -135,8 +137,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomiSceneDetection.xml \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/display/qdcm_calib_data_xiaomi_m81_36_02_0a_dualdsi_dsc_lcd_video_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_xiaomi_m81_36_02_0a_dualdsi_dsc_lcd_video_panel.json \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/display/qdcm_calib_data_xiaomi_m81_42_02_0b_dualdsi_dsc_lcd_video_panel.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_xiaomi_m81_42_02_0b_dualdsi_dsc_lcd_video_panel.json \
-    vendor/xiaomi/liuqin/proprietary/vendor/etc/displayconfig/display_id_4630947141052476289.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947141052476289.xml \
-    vendor/xiaomi/liuqin/proprietary/vendor/etc/displayconfig/display_id_4630947200012256897.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947200012256897.xml \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/faceunlock/resources.zip:$(TARGET_COPY_OUT_VENDOR)/etc/faceunlock/resources.zip \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/init/hw/init.batterysecret.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.batterysecret.rc \
     vendor/xiaomi/liuqin/proprietary/vendor/etc/sensors/config/lsm6dso_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/lsm6dso_0.json \
